@@ -1,0 +1,32 @@
+{
+  "title": "DeepAI Code Snippet",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "style",
+  "markup": {
+    "language": "html",
+    "content": ""
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "stencil",
+    "content": "                 (14)      (13)       (11)          (1)\n                  |         |           |            |\n        [Winglet]---[Aileron]---[Left Wing Panel]---[Propeller]\n                                               |\n         (19)      (4)      (6)          (2)         (22)\n          |         |        |            |           |\n [Landing Gear]--[Fuselage]--[Seat]--[Engine Mount]--[Ballistic Parachute]\n\n\n                       (12)      (15)    (16)    (17)    (18)\n                        |         |       |       |       |\n                 [Right Wing Panel]--[Horizontal Stabilizer]--[Elevator]--[Vertical Stab.]--[Rudder]"
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "46"
+}
